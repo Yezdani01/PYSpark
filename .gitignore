@@ -1,0 +1,32 @@
+# Jupyter Notebook checkpoints & caches
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.virtual_documents/
+.jupyter_ystore.db
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables & secrets
+.env
+*.env
+.env.*
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
